@@ -98,6 +98,7 @@ async function handler(event, env) {
       "Amazon password assistance",
       "amazon.com: Password recovery",
       "Asistencia con la contraseña de Amazon",
+      "Este código vence en 15 minutos",
       "Netflix: Tu código de inicio de sesión",
       "Tu código de verificación",
       "Urgente: Tu código de un solo uso de HBO Max",
